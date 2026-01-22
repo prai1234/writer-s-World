@@ -1,0 +1,231 @@
+/* ========== Base ========== */
+* {
+  box-sizing: border-box;
+}
+.page {
+  padding-top: 60px; /* height of the navbar */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: #f2f2f2;
+  background-color: #2b2b2b;
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.4;
+}
+
+/* ========== Nav ========== */
+nav {
+  position: fixed;          /* 👈 stays on screen */
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 16px;
+  background-color: lime;
+  border-bottom: 1px solid #000;
+
+  z-index: 1000;            /* stays above everything */
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #000;
+  background-color: lime;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s, transform 0.05s;
+}
+
+nav a:hover {
+  background-color: #111;
+  color: lime;
+}
+
+nav a:active {
+  transform: translateY(1px);
+}
+
+/* ========== Login Card ========== */
+.block {
+  width: min(400px, 94%);
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #000;
+  border-radius: 14px;
+  background-color: lime;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ========== Logo ========== */
+.logo {
+  max-width: 120px;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 10px;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.logo:hover {
+  transform: scale(1.15);
+}
+
+/* ========== Form ========== */
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 700;
+  color: #111;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #111;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #000;
+}
+
+/* ========== Button ========== */
+button {
+  width: 140px;
+  padding: 10px 12px;
+  border: 2px solid #111;
+  border-radius: 10px;
+  background-color: #ffeb3b;
+  color: #111;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  align-self: center;
+  transition: transform 0.05s, background-color 0.2s, filter 0.2s;
+}
+
+button:hover {
+  background-color: #111;
+  color: lime;
+  filter: brightness(0.95);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* ========== Register Section ========== */
+.register-text {
+  text-align: center;
+  color: #111;
+  margin-top: 6px;
+}
+
+.register-line {
+  margin: 0;
+}
+
+.register-link {
+  color: #0b57d0;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
+
+/* ========== Social Register ========== */
+.social-register {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 2px solid rgba(0, 0, 0, 0.2);
+}
+
+.social-title {
+  margin: 0 0 10px;
+  font-weight: 800;
+  color: #111;
+}
+
+/* 👉 ONE LINE SOCIAL BUTTONS */
+.social-buttons {
+  display: flex;
+  gap: 2px;
+}
+
+.social-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  padding: 5px;
+  border: 2px solid #111;
+  border-radius: 5px;
+
+  background: #fff;
+  color: #111;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 13px;
+
+  transition: transform 0.05s, filter 0.2s;
+}
+
+.social-btn:hover {
+  background-color: #111;
+  color: lime;
+  filter: brightness(0.95);
+  transform: scale(1.03);
+}
+
+.social-btn:active {
+  transform: translateY(1px);
+}
+
+.social-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* ========== Small Text ========== */
+h6 {
+  margin: 0 0 12px;
+  color: #111;
+  text-align: center;
+}
+
+
+/* ========== Mobile Safety ========== */
+@media (max-width: 420px) {
+  .social-buttons {
+    flex-wrap: wrap;
+  }
+
+  .social-btn {
+    flex: 1 1 48%;
+  }
+}
+
+
